@@ -1,6 +1,6 @@
 # tasko — Task Orchestrator
 
-A concurrent task orchestrator written in Go. Define shell commands in a JSON config file and run them in parallel using a worker pool, with per-task deadlines and graceful shutdown on interrupt.
+A concurrent task orchestrator written in Go. Defines shell commands in a JSON config file and run them in parallel using a worker pool, with per-task deadlines and graceful shutdown on interrupt.
 
 ## Project Structure
 
