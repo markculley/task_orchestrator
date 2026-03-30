@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "bin_path": "/usr/bin/say",
+      "proc_name": "voice-alert",
+      "args": ["Task orchestrator is now running"],
+      "deadline_seconds": 5,
+      "priority": 10
+    },
+    {
+      "bin_path": "/bin/zsh",
+      "proc_name": "quick-system-check",
+      "args": ["-c", "sw_vers && uptime"],
+      "deadline_seconds": 2,
+      "priority": 5
+    },
+    {
+      "bin_path": "/usr/bin/du",
+      "proc_name": "disk-usage-heavy",
+      "args": ["-sh", "/Users"],
+      "deadline_seconds": 1,
+      "priority": 1
+    },
+    {
+      "bin_path": "/bin/zsh",
+      "proc_name": "long-running-worker",
+      "args": ["-c", "for i in {1..5}; do echo 'Working...'; sleep 2; done"],
+      "deadline_seconds": 30,
+      "priority": 3
+    },
+    {
+      "bin_path": "/usr/bin/nc",
+      "proc_name": "network-timeout-test",
+      "args": ["-z", "-v", "8.8.8.8", "53"],
+      "deadline_seconds": 3,
+      "priority": 2
+    }
+  ]
+}
